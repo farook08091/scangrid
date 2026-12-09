@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Barcode to Excel : ScanGrid</title>
+  <meta name="description" content="Official Privacy Policy for Barcode to Excel : ScanGrid (com.thaha.scangrid). 100% On-Device Local Storage, No Internet Permission in Release Builds, Zero Ads, Zero Tracking.">
+
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Effects -->
+  <div class="bg-glow-1"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="index.html" class="logo-container">
+      <img src="images/logo.png" alt="ScanGrid Logo" class="logo-img">
+      <span class="logo-text">Scan<span>Grid</span></span>
+      <span class="logo-tag">BARCODE TO EXCEL</span>
+    </a>
+    <a href="index.html" class="btn-primary">
+      ← Back to Home
+    </a>
+  </nav>
+
+  <!-- Legal Container -->
+  <div class="legal-container">
+    <h1>Privacy Policy</h1>
+    <div class="update-date">Last Updated: December 8, 2026 • Effective Date: December 8, 2026</div>
+
+    <div class="legal-content">
+      <p>
+        At <strong>Barcode to Excel : ScanGrid</strong> (Android package identifier: <code>com.thaha.scangrid</code>), we are committed to complete business data confidentiality and offline-first privacy.
+      </p>
+      <p>
+        ScanGrid is engineered around a strict offline architecture: <strong>100% On-Device Local Storage, No Internet Permission in Release Builds, Zero Cloud Servers, Zero Advertising SDKs, and Zero Data Tracking</strong>. This Privacy Policy explains what data the app handles on your device and how Android permissions are used.
+      </p>
+
+      <h2>1. 100% On-Device Local Data Storage</h2>
+      <p>
+        ScanGrid stores all operational inventory data exclusively on your physical device inside an app-private SQLite database and app-private storage:
+      </p>
+      <ul>
+        <li><strong>Audit &amp; Scan Data:</strong> Session names, locations, notes, custom tracking columns, barcodes, item names, quantities, prices, taxes, and expected vs. counted audit values.</li>
+        <li><strong>Catalog &amp; Optional Media:</strong> Imported master product lists, optional item photos attached during scanning, and an optional store/company logo.</li>
+        <li><strong>App Preferences:</strong> Currency symbol, GSTIN/tax label, theme mode, sound/haptic preferences, and hardware scanner settings.</li>
+        <li><strong>No Accounts &amp; No Cloud Servers:</strong> We do not operate remote servers, user accounts, or external APIs. Your inventory data never leaves your device unless you explicitly choose to export and share a file.</li>
+      </ul>
+
+      <h2>2. Android Permissions &amp; Camera Usage</h2>
+      <p>
+        ScanGrid requests only minimal permissions required for core barcode inventory workflows:
+      </p>
+      <ul>
+        <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used solely for real-time on-device barcode and QR code decoding and optional item photo capture. Camera frames are processed strictly on-device and are never transmitted or recorded as video/audio.</li>
+        <li><strong>System File Picker &amp; Share Sheet:</strong> Catalog imports, exports (<code>.xlsx</code>, <code>.csv</code>, <code>.pdf</code>, <code>.json</code>, <code>.txt</code>), receipt printing, and local <code>.zip</code> backups use Android's standard Storage Access Framework pickers and OS share sheet. ScanGrid strips broad legacy storage permissions (<code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>READ_MEDIA_*</code>) from its manifest.</li>
+        <li><strong>No Internet Permission in Release Builds:</strong> Release builds explicitly strip <code>android.permission.INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> from the merged Android manifest, making unauthorized network transmission technically impossible.</li>
+      </ul>
+
+      <h2>3. Exports, Sharing &amp; Local Backups</h2>
+      <p>
+        When you export a report, print a receipt PDF, or create a full local <code>.zip</code> backup and tap <strong>Share</strong> or <strong>Open</strong>, Android hands that file directly to the third-party app you choose (such as WhatsApp, Gmail, Google Drive, or your print service). That destination app's privacy policy governs how it handles the shared file. ScanGrid itself never transmits your files anywhere.
+      </p>
+
+      <h2>4. Third-Party Advertising &amp; Analytics</h2>
+      <p>
+        ScanGrid contains <strong>NO advertising SDKs</strong> and <strong>NO analytics, crash-reporting, or tracking SDKs</strong>. Error diagnostics stay strictly local on your device. We do not collect, sell, rent, or share personal or business data with any third party.
+      </p>
+
+      <h2>5. Security &amp; Data Deletion</h2>
+      <ul>
+        <li><strong>Backup Extraction Disabled:</strong> Automated Android ADB/system app backup is disabled via <code>android:allowBackup="false"</code> to protect local business databases against unauthorized USB extraction.</li>
+        <li><strong>R8 Code Hardening:</strong> Release builds are compiled with R8 code shrinking and obfuscation.</li>
+        <li><strong>Data Deletion:</strong> You can delete individual items, archive or delete entire sheets, purge catalog data, or uninstall ScanGrid at any time to remove its app-private SQLite database and stored photos. Because there are no servers, there is no server-side data to request deletion for.</li>
+      </ul>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        ScanGrid is a business inventory utility not directed to children under 13, and does not knowingly collect personal information from anyone.
+      </p>
+
+      <h2>7. Developer Contact &amp; Inquiries</h2>
+      <p>
+        Questions regarding this Privacy Policy or ScanGrid's privacy architecture can be sent to:
+      </p>
+      <p>
+        <strong>Email Support:</strong> <a href="mailto:farook0809@gmail.com" style="color: var(--emerald-light); font-weight: 700;">farook0809@gmail.com</a><br>
+        <strong>Application:</strong> Barcode to Excel : ScanGrid (<code>com.thaha.scangrid</code>)
+      </p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div>
+      &copy; 2026 Barcode to Excel : ScanGrid (<code>com.thaha.scangrid</code>). All rights reserved. Built for Android.
+    </div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="mailto:farook0809@gmail.com">Contact Support</a>
+    </div>
+  </footer>
+
+</body>
+</html>

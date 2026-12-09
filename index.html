@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barcode to Excel : ScanGrid — 100% Offline Stock Audit &amp; Inventory Scanner</title>
+  <meta name="description" content="ScanGrid is a 100% offline Android barcode scanner to Excel, CSV, PDF &amp; thermal receipt utility. Batch scan with camera or Bluetooth/USB HID guns, reconcile expected vs counted stock, compare two counts, and keep all inventory data strictly on-device.">
+  <meta name="keywords" content="Barcode to Excel, ScanGrid, Offline Barcode Scanner, Stock Audit App, Inventory Counter Android, Expected vs Counted Reconciliation, Multi-Sheet Excel Export, Thermal Receipt PDF, Barcode Scanner CSV, Ad-Free Stock Taking">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Barcode to Excel : ScanGrid — Offline Stock Audit &amp; Inventory Scanner">
+  <meta property="og:description" content="Batch scan barcodes &amp; QR codes, reconcile expected vs counted stock, compare two counts, and export multi-sheet Excel (.xlsx), CSV, and branded Audit PDFs — 100% offline with zero ads.">
+  <meta property="og:image" content="images/hero_banner.png">
+
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Effects -->
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+  <div class="bg-glow-3"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="#" class="logo-container">
+      <img src="images/logo.png" alt="ScanGrid Logo" class="logo-img">
+      <span class="logo-text">Scan<span>Grid</span></span>
+      <span class="logo-tag">BARCODE TO EXCEL</span>
+    </a>
+    <ul class="nav-links" id="nav-menu">
+      <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#comparison">Comparison</a></li>
+      <li><a href="#gallery">Screenshots</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li class="mobile-menu-cta">
+        <a href="https://play.google.com/store/apps/details?id=com.thaha.scangrid" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%; justify-content: center;">
+          <svg viewBox="0 0 24 24"><path d="M3 20.5v-17c0-.55.45-1 1-1h.09c.27 0 .52.11.7.3l14.28 14.28c.39.39.39 1.02 0 1.41L4.79 22.28c-.18.19-.43.3-.7.3H4c-.55 0-1-.45-1-1zM14.53 12L4.71 2.18c-.1-.1-.23-.18-.38-.21l9.16 9.16c.39.39 1.02.39 1.41 0z"/></svg>
+          Get on Google Play
+        </a>
+      </li>
+    </ul>
+    <div class="nav-actions">
+      <a href="https://play.google.com/store/apps/details?id=com.thaha.scangrid" target="_blank" rel="noopener noreferrer" class="btn-primary nav-btn-desktop">
+        <svg viewBox="0 0 24 24"><path d="M3 20.5v-17c0-.55.45-1 1-1h.09c.27 0 .52.11.7.3l14.28 14.28c.39.39.39 1.02 0 1.41L4.79 22.28c-.18.19-.43.3-.7.3H4c-.55 0-1-.45-1-1zM14.53 12L4.71 2.18c-.1-.1-.23-.18-.38-.21l9.16 9.16c.39.39 1.02.39 1.41 0z"/></svg>
+        Play Store
+      </a>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="badge">
+        <span class="badge-dot"></span>
+        100% Offline • Zero Ads • Zero Cloud Tracking
+      </div>
+      <h1 class="hero-title">Scan Faster. <br><span>Audit Accurately.</span> <span class="accent-gold">Export Instantly.</span></h1>
+      <p class="hero-desc">
+        Turn your Android device into an offline barcode &amp; QR stock-counting terminal. Conduct rapid batch counts with your camera, Bluetooth/USB HID scanner gun, or volume keys, reconcile expected vs. counted stock variances, and export multi-sheet Excel, CSV, Audit PDF, and 58/80mm thermal receipts—with zero logins or cloud dependency.
+      </p>
+      <div class="hero-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.thaha.scangrid" target="_blank" rel="noopener noreferrer" class="btn-primary" style="padding: 0.9rem 2.2rem; font-size: 1.05rem;">
+          <svg viewBox="0 0 24 24" style="width: 22px; height: 22px;"><path d="M3 20.5v-17c0-.55.45-1 1-1h.09c.27 0 .52.11.7.3l14.28 14.28c.39.39.39 1.02 0 1.41L4.79 22.28c-.18.19-.43.3-.7.3H4c-.55 0-1-.45-1-1zM14.53 12L4.71 2.18c-.1-.1-.23-.18-.38-.21l9.16 9.16c.39.39 1.02.39 1.41 0z"/></svg>
+          Get on Google Play
+        </a>
+        <a href="#how-it-works" class="btn-secondary">
+          See How It Works →
+        </a>
+      </div>
+
+      <!-- Quick Stats Row -->
+      <div class="stats-container">
+        <div class="stat-item">
+          <h4>0 Ads</h4>
+          <p>Clean Free Utility</p>
+        </div>
+        <div class="stat-item">
+          <h4>6<span>+</span></h4>
+          <p>Export Formats</p>
+        </div>
+        <div class="stat-item">
+          <h4>2-Count</h4>
+          <p>Variance &amp; Compare</p>
+        </div>
+        <div class="stat-item">
+          <h4>0 Cloud</h4>
+          <p>Offline SQLite Privacy</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Mockup Phone Image -->
+    <div class="hero-media">
+      <div class="hero-phone-wrapper">
+        <img src="images/screen_2.png" alt="ScanGrid Live Batch Barcode & QR Scanner HUD" class="hero-phone-screen">
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works" class="how-section">
+    <div style="text-align: center;">
+      <span class="section-tag">Streamlined 3-Step Workflow</span>
+      <h2 class="section-title">How ScanGrid Simplifies Stock Counting</h2>
+      <p class="section-subtitle">Built for retail stores, warehouses, pharmacies, and wholesale godowns—even in basements with zero signal.</p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <div class="step-icon">📦</div>
+        <h3>Create Sheet or Import Catalog</h3>
+        <p>Start a Quick Sheet or Stock Audit in one tap. Import your product master or expected quantities from CSV/Excel, and add custom tracking columns for batch, expiry, or rack numbers.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <div class="step-icon">⚡</div>
+        <h3>Batch Scan &amp; Auto-Merge</h3>
+        <p>Scan continuously with your camera (torch, pinch zoom, draggable scan window), connect a Bluetooth/USB HID scanner gun, or trigger scans using volume keys with instant beep and haptic feedback.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <div class="step-icon">📊</div>
+        <h3>Reconcile &amp; Export Reports</h3>
+        <p>Inspect Short (-), Over (+), and Matched discrepancies, compare two audit sheets side by side, and share Multi-Sheet Excel (.xlsx), CSV, Branded Audit PDFs, or 58/80mm thermal receipt PDFs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Features Section -->
+  <section id="features" class="features-section">
+    <div style="text-align: center;">
+      <span class="section-tag">Complete Inventory Toolkit</span>
+      <h2 class="section-title">Everything Shops &amp; Warehouses Need</h2>
+      <p class="section-subtitle">Engineered in Flutter with offline SQLite storage, GTIN validation, and zero network permissions in release builds.</p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-box">
+        <div class="feature-icon-wrapper">📷</div>
+        <h3>Batch Camera &amp; HID Gun Support</h3>
+        <p>Switch between continuous batch scanning, single-shot pause mode, manual barcode entry, or Bluetooth/USB HID keyboard-wedge scanner guns with configurable Enter/Tab suffix detection.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon-wrapper">⚖️</div>
+        <h3>Expected vs. Counted Reconciliation</h3>
+        <p>Load expected book stock per SKU and immediately identify Short (-), Over (+), and Matched items alongside real-time counted vs. expected stock valuation.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon-wrapper">🔍</div>
+        <h3>Two-Count Side-by-Side Diff</h3>
+        <p>Compare any two count sessions (such as Shift 1 vs. Shift 2 or auditor vs. supervisor) with instant filters for Changed, Matched, and First/Second-only items.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon-wrapper">📑</div>
+        <h3>Multi-Sheet Excel, CSV &amp; PDF</h3>
+        <p>Generate formatted Excel workbooks (.xlsx) across single or multiple sessions, ERP-friendly CSV, JSON/TXT, and formal Audit PDFs with store logo, GSTIN, signatures, and Tamil/Indic script shaping.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon-wrapper">🧾</div>
+        <h3>58mm &amp; 80mm Thermal Receipt PDF</h3>
+        <p>Format crisp 58mm and 80mm roll-paper receipt PDFs ready to print through Android print services or share directly with store owners and supervisors.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon-wrapper">🛡️</div>
+        <h3>Catalog, Photos &amp; Local .zip Backup</h3>
+        <p>Maintain a searchable master product catalog, attach item photos, lock finished audit sheets against accidental edits, and export or merge full local .zip database backups anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Store Branding Showcase -->
+  <section class="showcase-section">
+    <div style="text-align: center;">
+      <span class="section-tag">Store Branding &amp; Control</span>
+      <h2 class="section-title">Configured for Real Businesses</h2>
+      <p class="section-subtitle">Customize your business profile, GSTIN, store emblem, currency symbol, hardware scan preferences, and local .zip database backups.</p>
+    </div>
+    <div class="showcase-frame">
+      <img src="images/showcase_settings.jpg" alt="ScanGrid Business Profile, Multi-Currency, GSTIN & Backup Showcase">
+    </div>
+  </section>
+
+  <!-- Comparison Section -->
+  <section id="comparison" class="compare-section">
+    <div style="text-align: center;">
+      <span class="section-tag">Why Teams Choose ScanGrid</span>
+      <h2 class="section-title">ScanGrid vs. Paper &amp; Cloud Scanners</h2>
+      <p class="section-subtitle">See how a privacy-first offline scanner compares against manual clipboards and subscription-gated apps.</p>
+    </div>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Feature / Capability</th>
+            <th class="highlight-col">Barcode to Excel : ScanGrid</th>
+            <th>Paper &amp; Clipboard Counting</th>
+            <th>Ad-Supported / Cloud Apps</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Batch Scanning &amp; Duplicate Handling</strong></td>
+            <td class="highlight-col"><span class="check-icon">✓</span> Camera, HID Gun &amp; Merge/Split Modes</td>
+            <td><span class="cross-icon">✕</span> Manual Tally Marks &amp; Re-Entry</td>
+            <td><span class="check-icon">✓</span> Often Row-Capped on Free Tier</td>
+          </tr>
+          <tr>
+            <td><strong>Expected vs. Counted Variance</strong></td>
+            <td class="highlight-col"><span class="check-icon">✓</span> Built-In Short / Over / Matched Audit</td>
+            <td><span class="cross-icon">✕</span> Slow Spreadsheet Formulas Later</td>
+            <td><span class="cross-icon">✕</span> Usually Locked Behind Paid Plans</td>
+          </tr>
+          <tr>
+            <td><strong>Two-Count Session Comparison</strong></td>
+            <td class="highlight-col"><span class="check-icon">✓</span> Instant Cross-Session Diff Filters</td>
+            <td><span class="cross-icon">✕</span> Error-Prone Manual Checking</td>
+            <td><span class="cross-icon">✕</span> Rarely Included</td>
+          </tr>
+          <tr>
+            <td><strong>Export Breadth</strong></td>
+            <td class="highlight-col"><span class="check-icon">✓</span> Multi-Sheet XLSX, CSV, PDF, Thermal PDF, JSON</td>
+            <td><span class="cross-icon">✕</span> Re-Type Into PC Manually</td>
+            <td><span class="cross-icon">✕</span> Basic CSV or Watermarked PDF</td>
+          </tr>
+          <tr>
+            <td><strong>Offline &amp; Data Sovereignty</strong></td>
+            <td class="highlight-col"><span class="check-icon">✓</span> 100% Local SQLite (Zero Internet Needed)</td>
+            <td><span class="check-icon">✓</span> Offline Paper</td>
+            <td><span class="cross-icon">✕</span> Requires Sign-Up or Cloud Sync</td>
+          </tr>
+          <tr>
+            <td><strong>Ads, Logins &amp; Subscriptions</strong></td>
+            <td class="highlight-col"><span class="check-icon">✓</span> Zero Ads, Zero Accounts, Free Forever</td>
+            <td><span class="check-icon">✓</span> None</td>
+            <td><span class="cross-icon">✕</span> Banner Ads or Monthly Fees</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Screenshots Gallery Section -->
+  <section id="gallery" class="gallery-section">
+    <div style="text-align: center;">
+      <span class="section-tag">Visual Walkthrough</span>
+      <h2 class="section-title">Designed for Speed in Dark &amp; Bright Aisles</h2>
+      <p class="section-subtitle">Swipe through ScanGrid's key screens—from live batch scanning to variance audits and multi-sheet Excel exports.</p>
+    </div>
+
+    <div class="gallery-scroll">
+      <div class="phone-card-item">
+        <img src="images/screen_1.png" alt="ScanGrid Home Dashboard and Live Valuation">
+        <div class="phone-caption">Live Valuation Dashboard</div>
+      </div>
+
+      <div class="phone-card-item">
+        <img src="images/screen_2.png" alt="ScanGrid Continuous Batch Barcode Scanner">
+        <div class="phone-caption">Batch Scanner &amp; ROI Box</div>
+      </div>
+
+      <div class="phone-card-item">
+        <img src="images/screen_3.png" alt="ScanGrid Expected vs Counted Reconciliation">
+        <div class="phone-caption">Variance Reconciliation</div>
+      </div>
+
+      <div class="phone-card-item">
+        <img src="images/screen_4.png" alt="ScanGrid Audit PDF Reports and Thermal Receipt Slips">
+        <div class="phone-caption">Audit PDF &amp; Receipt Slips</div>
+      </div>
+
+      <div class="phone-card-item">
+        <img src="images/screen_5.png" alt="ScanGrid Multi-Sheet Excel and CSV Export">
+        <div class="phone-caption">Multi-Sheet Excel &amp; CSV</div>
+      </div>
+
+      <div class="phone-card-item">
+        <img src="images/screen_6.png" alt="ScanGrid 100% Offline Privacy Architecture">
+        <div class="phone-caption">100% Offline &amp; Private</div>
+      </div>
+
+      <div class="phone-card-item">
+        <img src="images/screen_7.png" alt="ScanGrid Universal Export and Sharing Options">
+        <div class="phone-caption">Universal Export &amp; Share</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="faq-section">
+    <div style="text-align: center;">
+      <span class="section-tag">Got Questions?</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-subtitle">Everything you need to know about offline scanning, Excel/PDF exports, hardware scanners, and backups.</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item active">
+        <button type="button" class="faq-question" aria-expanded="true">What export formats does ScanGrid support?</button>
+        <div class="faq-answer">
+          ScanGrid exports directly to formatted Microsoft Excel workbooks (<strong>.xlsx</strong>, single-sheet and multi-session workbooks), universal <strong>.csv</strong> spreadsheets, formal branded <strong>Audit PDFs</strong>, <strong>58mm / 80mm thermal receipt PDFs</strong>, as well as <strong>.json</strong> and <strong>.txt</strong> files.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" aria-expanded="false">Does it work with external Bluetooth or USB barcode scanner guns?</button>
+        <div class="faq-answer">
+          <strong>Yes.</strong> Any Bluetooth or USB HID keyboard-wedge barcode gun works seamlessly with ScanGrid, with configurable scan suffix handling (Auto, Enter, Tab, or None). You can also enable volume-key triggers for hands-free camera re-scanning.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" aria-expanded="false">How does Expected vs. Counted stock reconciliation work?</button>
+        <div class="faq-answer">
+          In any Stock Audit session, import your expected quantities (or add expected SKUs manually) before or during counting. ScanGrid automatically calculates discrepancies and badges every SKU as <strong>Short (-)</strong>, <strong>Over (+)</strong>, or <strong>Matched</strong> along with counted vs. expected stock valuation. You can also compare two count sheets side by side.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" aria-expanded="false">Are my stock sheets, prices, or barcodes uploaded to any server?</button>
+        <div class="faq-answer">
+          <strong>Never.</strong> ScanGrid has zero cloud backend, no login accounts, no ads, and no analytics trackers. Production Android release builds even strip the <code>INTERNET</code> permission completely so your inventory data stays strictly on your device.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" aria-expanded="false">How can I back up or move my catalog and audit sheets to another phone?</button>
+        <div class="faq-answer">
+          Open <strong>Settings</strong> to export a complete local <strong>.zip</strong> backup containing your SQLite database, catalog items, attached item photos, and store logo. On your new phone, restore the full archive or merge it safely without overwriting existing sheets.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" aria-expanded="false">Does ScanGrid support custom currencies and Tamil/regional product names in PDFs?</button>
+        <div class="faq-answer">
+          Yes. You can configure your currency symbol (such as INR ₹, USD $, EUR €, GBP £, or custom codes), business name, GSTIN/tax ID, logo, and optional auditor/manager signature blocks. ScanGrid also bundles regional fonts (including Tamil PDF shaping) so regional script product and store names render properly in Audit PDFs.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button type="button" class="faq-question" aria-expanded="false">Is ScanGrid free to use without item limits or ads?</button>
+        <div class="faq-answer">
+          <strong>Yes.</strong> ScanGrid is a 100% ad-free utility with no subscription paywalls, no scan quotas, and no hidden item caps.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Download Section -->
+  <section class="cta-section">
+    <div class="cta-box">
+      <h2 class="cta-title">Simplify Your Stock Audits Today</h2>
+      <p class="cta-desc">Replace slow manual tally sheets with fast offline barcode counting, reconciliation, and instant Excel &amp; PDF exports.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.thaha.scangrid" target="_blank" rel="noopener noreferrer" class="btn-primary" style="font-size: 1.15rem; padding: 1.1rem 2.8rem;">
+        <svg viewBox="0 0 24 24" style="width: 26px; height: 26px;"><path d="M3 20.5v-17c0-.55.45-1 1-1h.09c.27 0 .52.11.7.3l14.28 14.28c.39.39.39 1.02 0 1.41L4.79 22.28c-.18.19-.43.3-.7.3H4c-.55 0-1-.45-1-1zM14.53 12L4.71 2.18c-.1-.1-.23-.18-.38-.21l9.16 9.16c.39.39 1.02.39 1.41 0z"/></svg>
+        Download on Google Play
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div>
+      &copy; 2026 Barcode to Excel : ScanGrid (<code>com.thaha.scangrid</code>). All rights reserved. Built for Android.
+    </div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="mailto:farook0809@gmail.com">Contact Support</a>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
